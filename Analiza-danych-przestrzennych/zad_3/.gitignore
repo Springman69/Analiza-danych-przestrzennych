@@ -1,0 +1,5 @@
+venv/
+.venv/
+__pycache__/
+data/arkusz.tif
+data/centrum_10cm.tif
